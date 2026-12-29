@@ -68,4 +68,4 @@ function gotResult(results, error) {
   }
 
   classifyVideo();
-}https://bdeshna1985-dev.github.io/1asl/
+}
